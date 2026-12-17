@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday, Anissa Ardiana</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Parisienne&family=Jost:wght@300;400;500;600&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="extras.css">
+
+<script src="sakura.js"></script>
+</head>
+
+<body>
+
+  <!-- ================= MUSIC ================= -->
+
+  <audio id="bgm" loop preload="auto">
+    <source src="musik/musik_klimaks.mp3" type="audio/mpeg">
+  </audio>
+
+  <button
+    id="musicToggle"
+    class="music-toggle"
+    type="button"
+    aria-label="Putar musik"
+    aria-pressed="false"
+  >
+
+    <svg
+      class="icon-off"
+      width="19"
+      height="19"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.8"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    >
+      <path d="M9 18V5l12-2v13"/>
+      <circle cx="6" cy="18" r="3"/>
+      <circle cx="18" cy="16" r="3"/>
+    </svg>
+
+    <span class="icon-on">
+      <span></span>
+      <span></span>
+      <span></span>
+    </span>
+
+  </button>
+
+
+  <!-- ================= HERO ================= -->
+
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <div class="eyebrow">
+        Sebuah Ucapan Kecil
+      </div>
+
+      <h1 class="headline">
+        Selamat Ulang Tahun
+      </h1>
+
+      <p class="eyebrow">
+        Haiii
+      </p>
+
+      <span class="script-name">
+        Sayang
+      </span>
+
+    </div>
+
+    <div class="scroll-cue"></div>
+
+  </section>
+
+
+  <!-- ================= WAVE ================= -->
+
+  <div class="wave-divider">
+
+    <svg
+      viewBox="0 0 1440 100"
+      preserveAspectRatio="none"
+    >
+
+      <path
+        d="M0,40 C240,90 480,10 720,45 C960,80 1200,20 1440,50 L1440,100 L0,100 Z"
+      ></path>
+
+    </svg>
+
+  </div>
+
+
+  <!-- ================= MESSAGE ================= -->
+
+  <section class="message-section">
+
+    <div class="letter-card">
+
+
+      <p class="to-line fade-el">
+        Ada sedikit tulisan dariku, untukmu
+      </p>
+
+
+      <div class="banner fade-el">
+
+        <span class="banner-flag">
+          
+        </span>
+
+        <span class="banner-text">
+          My Favorite Chapter
+        </span>
+
+        <span class="banner-flag">
+          
+        </span>
+
+      </div>
+
+
+      <p class="msg emphasis fade-el">
+        Happy birthday, my favorite chapter.
+      </p>
+
+
+      <p class="msg fade-el">
+        Kalau kupikir-pikir lagi, tiga tahun bukan sekadar hitungan di kalender.
+        Ia adalah ratusan hari biasa yang pelan-pelan kau ubah
+        menjadi halaman-halaman yang ingin kubaca ulang.
+      </p>
+
+
+      <p class="msg fade-el">
+        Kita sudah melewati banyak bab yang tak mudah.
+        Ada hari-hari ketika kita saling menjauh,
+        ada percakapan yang lebih banyak jedanya daripada katanya,
+        dan ada saat-saat ketika menutup buku ini terasa jauh lebih masuk akal.
+        Namun entah bagaimana, kita selalu menemukan halaman untuk kembali.
+        Dan aku makin yakin, itu bukan kebetulan.
+        Itu penulis takdir yang tahu persis ke mana cerita ini hendak dibawa.
+      </p>
+
+
+      <p class="msg fade-el">
+        Darimu aku belajar banyak.
+        Tentang sabar, tentang menerima,
+        dan tentang bertahan bukan karena terpaksa, melainkan karena memang ingin.
+        Terima kasih telah memilih tinggal di dalam ceritaku,
+        bahkan ketika aku bukan tokoh terbaik di dalamnya.
+      </p>
+
+
+      <!-- ================= MEMORY ================= -->
+
+      <div class="polaroid-wrap fade-el">
+
+
+        <!-- NOTE LEFT -->
+
+        <div
+          class="paper-note note-left"
+          role="button"
+          tabindex="0"
+          aria-label="Buka catatan"
+        >
+
+          <div class="note-text">
+
+            <p>
+              Romeo pernah bersumpah akan menantang bintang-bintang
+              demi kekasihnya. Aku tak sehebat itu.
+              Tapi untukmu, aku bersedia terus belajar,
+              menjadi penulis yang lebih baik bagi kisah kita.
+            </p>
+
+          </div>
+
+          <span class="note-sign">
+            - Daa
+          </span>
+
+          <span class="note-hint">
+            ketuk buat baca
+          </span>
+
+        </div>
+
+
+        <!-- POLAROID -->
+
+        <div class="polaroid">
+
+          <img
+            src="images/picture2.jpg"
+            alt="Kenangan"
+          >
+
+          <span class="polaroid-caption">
+            Not a fairytale, but something better: real, honest, and ours.&#9825;
+          </span>
+
+        </div>
+
+
+        <!-- NOTE RIGHT -->
+
+        <div
+          class="paper-note note-right"
+          role="button"
+          tabindex="0"
+          aria-label="Buka catatan"
+        >
+
+          <div class="note-text">
+
+            <p>
+              You make ordinary days feel like they matter.
+              Dan bagiku, itu salah satu bentuk cinta yang paling jujur:
+              tak perlu panggung megah, cukup hadir
+              dan membuat hal-hal biasa terasa berarti.
+            </p>
+
+          </div>
+
+          <span class="note-sign">
+            - Daa
+          </span>
+
+          <span class="note-hint">
+            ketuk buat baca
+          </span>
+
+        </div>
+
+      </div>
+
+
+      <!-- ================= DIVIDER ================= -->
+
+      <div class="divider-mark fade-el">
+
+        <span class="line"></span>
+
+        <span></span>
+
+        <span class="line"></span>
+
+      </div>
+
+
+      <p class="msg emphasis fade-el">
+        Di usia barumu, semoga semesta menulis banyak kalimat indah untukmu.
+      </p>
+
+
+      <p class="msg fade-el">
+        Semoga langkahmu dimudahkan, hatimu dijaga,
+        dan mimpi-mimpimu satu per satu menemukan jalannya.
+        Semoga kau selalu merasa cukup,
+        sebab bagiku kau sudah lebih dari cukup.
+      </p>
+
+
+      <!-- ================= VIDEO ================= -->
+
+      <div class="video-wrap fade-el">
+
+        <video
+          src="images/vid.mp4"
+          controls
+          playsinline
+          preload="metadata"
+          poster="images/picture1.jpg"
+        ></video>
+
+      </div>
+
+      <p class="video-caption fade-el">
+        our little memories &#127754;
+      </p>
+
+
+      <p class="msg fade-el">
+        Aku tak bisa berjanji bahwa setiap bab akan ringan.
+        Tapi aku bisa berjanji untuk terus ada,
+        untuk belajar menjadi penulis yang lebih baik bagi kisah kita,
+        dan untuk tetap memilihmu,
+        hari ini dan di setiap halaman setelahnya.
+      </p>
+
+
+      <!-- ================= CLOSING ================= -->
+
+      <div class="closing fade-el">
+
+        <p class="great-day">
+          Happy birthday, sayang! 
+        </p>
+
+        <p class="final-wish">
+          Selamat ulang tahun, cintaku.
+          Aku sayang kamu, lebih dari yang sanggup ditampung oleh tinta. &#9825;
+        </p>
+
+      </div>
+
+
+      <p class="footer-note fade-el">
+        Untukmu &mdash;Anissa Ardiana
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================= NOTE OVERLAY ================= -->
+
+  <div
+    id="noteOverlay"
+    class="note-overlay"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Catatan"
+  >
+
+    <div class="note-big">
+
+      <div
+        id="noteBigBody"
+        class="note-big-body"
+      ></div>
+
+      <button
+        id="noteClose"
+        class="note-close"
+        type="button"
+      >
+        Tutup
+      </button>
+
+    </div>
+
+  </div>
+
+
+  <!-- ================= SCRIPT ================= -->
+
+  <script src="script.js"></script>
+  <script src="extras.js"></script>
+
+</body>
+</html>
